@@ -1,0 +1,11 @@
+const prompt = require("prompt-sync")();
+let output = prompt("Give number ");
+console.log(output);
+let output_int = parseInt(output);
+let output_float = parseFloat(output);
+output_int = output_int*output_int;
+output_float = output_float*output_float;
+let output_i = output_int.toString();
+let output_f = output_float.toString();
+console.log("Float: "+output_f);
+console.log("Int "+output_i);
